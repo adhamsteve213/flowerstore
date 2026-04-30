@@ -9,7 +9,7 @@ src/main/resources
 *.iws
 *.iml
 *.ipr
-
+.qodo/
 ### Eclipse ###
 .apt_generated
 .classpath
